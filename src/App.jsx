@@ -17,28 +17,27 @@ function App() {
     address: '',
   });
 
+
+  // Write your JavaScript code here to handle the checkout process, form state, and modal behavior as per the requirements.
   const handleOpenCheckout = () => {
     setIsOrderPlaced(false);
-    setIsCheckoutOpen(true);
+   
   };
 
   const handleCloseCheckout = () => {
-    setIsCheckoutOpen(false);
+    
     setIsOrderPlaced(false);
   };
 
   const handleChange = (event) => {
     const { name, value } = event.target;
 
-    setFormData((currentFormData) => ({
-      ...currentFormData,
-      [name]: value,
-    }));
+    
   };
 
   const handleCheckout = (event) => {
     event.preventDefault();
-    setIsOrderPlaced(true);
+    
   };
 
   return (
